@@ -61,7 +61,3 @@ python manage.py migrate
 - `accounts/` – serializers, views, urls, models for user auth.
 - `tasks/` – serializers, views, urls, models for task management.
 
-When adding new features:
-- Keep views thin and delegate business logic to services/helpers.
-- Keep serializers focused on validation/representation.
-- Respect single responsibility and SOLID principles.
